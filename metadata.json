@@ -1,0 +1,9 @@
+{
+  "name": "OmniStudio AI",
+  "description": "A comprehensive creative studio powered by Gemini models for image generation, video creation, visual analysis, and audio processing.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
